@@ -1,1 +1,3 @@
-Welcome to the gbjam3 wiki!
+Welcome to the Tobu Tobu Girl wiki.
+
+There's nothing here right now. Sorry!
